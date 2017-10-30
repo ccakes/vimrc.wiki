@@ -1,1 +1,1 @@
-[Screenshots](/screenshots)
+[Screenshots](screenshots)
